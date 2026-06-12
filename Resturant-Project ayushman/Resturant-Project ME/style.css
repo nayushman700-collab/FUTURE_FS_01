@@ -1,0 +1,616 @@
+/* Custom Styles */
+body {
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+  opacity: 0;
+  background-color: #000;
+  animation: fadeInPage 0.8s ease-in forwards;
+}
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
+}
+/* Hero Section */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.75)),
+    url("img/hero-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.hero-section {
+  position: relative;
+
+  min-height: 100vh;
+
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.7)),
+    url("./img/hero-bg.png");
+
+  background-size: cover;
+
+  background-position: center;
+
+  background-repeat: no-repeat;
+
+  overflow: hidden;
+}
+
+/* Menu Cards */
+.menu-card {
+  transition: 0.4s;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.menu-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2) !important;
+}
+
+.menu-card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Reservation Box */
+.reservation-box {
+  background: white;
+  padding: 50px;
+  border-radius: 20px;
+}
+
+.form-control,
+.form-select {
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.form-control:focus {
+  border-color: #ffc107;
+  box-shadow: none;
+}
+/* Remove Black Strip & Make it Transparent */
+.custom-nav {
+  background: transparent !important;
+  padding: 20px 0;
+  transition: 0.4s all ease;
+}
+
+/* Logo Animation */
+.logo-text {
+  color: #ffc107 !important;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+}
+
+.nav-link-btn {
+  color: white !important;
+  text-decoration: none;
+  padding: 10px 20px;
+  margin: 0 5px;
+  border-radius: 50px;
+  font-weight: 500;
+  display: inline-block;
+  position: relative;
+  transition: 0.3s all ease-in-out;
+}
+
+/* Smooth Hover Animation */
+.nav-link-btn:hover {
+  background-color: #ffc107;
+  color: black !important;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(255, 193, 7, 0.4);
+}
+
+/* Add background when scrolling down (Optional, but looks professional) */
+.navbar.scrolled {
+  background: rgba(0, 0, 0, 0.95) !important;
+  padding: 10px 0 !important;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+.navbar {
+  transition: all 0.5s ease-in-out !important;
+  background: transparent !important;
+  padding: 20px 0;
+  z-index: 1000 !important;
+}
+/* Update Layout for Left-aligned text + Right-side Spinning Pizza */
+.hero-section .row {
+  width: 100%;
+  align-items: center;
+}
+
+.hero-text-container {
+  text-align: left;
+  opacity: 0;
+  transform: translateX(-50px);
+  animation: slideInLeft 1.2s cubic-bezier(0.19, 1, 0.22, 1) forwards !important;
+  padding-left: 2rem;
+  animation-delay: 0.1s; /* Confirms left alignment */
+}
+
+.hero-title {
+  color: white;
+  transition: all 0.6s cubic-bezier(0.25, 0.1, 0.25, 1) !important; /* Contrast color against dark background */
+}
+
+.hero-subtitle {
+  color: rgba(255, 255, 255, 0.8); /* Match color */
+  margin-bottom: 2rem;
+  transition: all 0.6s cubic-bezier(0.25, 0.1, 0.25, 1) !important;
+}
+
+/* Add spinning behavior like the video */
+.hero-animation-container {
+  overflow: hidden;
+  opacity: 0;
+  transform: scale(0.8) rotate(-20deg);
+  animation: slideInRight 1.5s cubic-bezier(0.165, 0.84, 0.44, 1) forwards;
+  display: flex;
+  animation-delay: 0.5s;
+  justify-content: center; /* Contains the motion */
+}
+
+.rotating-image {
+  width: 100%;
+  max-width: 480px;
+
+  display: block;
+  margin: auto;
+
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.5));
+
+  animation: constantSpin 40s linear infinite;
+}
+
+/* Keyframe for Spinning */
+@keyframes imgRotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.res-button {
+  transition: all 0.6s cubic-bezier(0.25, 0.1, 0.25, 1) !important;
+}
+.res-button:hover {
+  transform: scale(1.1) translateY(-5px);
+  box-shadow: 0 15px 30px rgba(255, 193, 7, 0.4) !important;
+}
+@keyframes constantSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@keyframes slideInRight {
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+@keyframes fadeInPage {
+  to {
+    opacity: 1;
+  }
+}
+
+#menu {
+  background-color: #ffffff !important; /* safed background */
+  color: #333 !important;
+}
+
+#menu h2,
+#menu h5 {
+  color: #000 !important;
+}
+
+#menu .text-muted {
+  color: #6c757d !important;
+}
+
+/* .menu-card {
+    background-color: #fff;
+    border: 1px solid #eee; 
+}  */
+.day-tab {
+  background: transparent !important;
+  color: white !important;
+  border: 1px solid rgba(255, 193, 7, 0.3) !important;
+  margin: 5px;
+  padding: 10px 25px !important;
+  border-radius: 50px !important;
+  transition: 0.3s all ease;
+}
+
+.day-tab.active {
+  background-color: #ffc107 !important;
+  color: black !important;
+  box-shadow: 0 5px 15px rgba(255, 193, 7, 0.4);
+  transform: translateY(-3px);
+}
+
+.tab-pane img {
+  height: 350px;
+  width: 100%;
+  object-fit: cover;
+  border: 2px solid #ffc107;
+}
+/* Subtitle Animation */
+.event-subtitle {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.7);
+  animation: fadeInSubtitle 2s ease-in-out infinite alternate;
+}
+
+@keyframes fadeInSubtitle {
+  from {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Smooth Buttons Styling */
+.custom-day-btn {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 193, 7, 0.2) !important;
+  color: white !important;
+  padding: 12px 25px !important;
+  border-radius: 12px !important;
+  font-weight: 500;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+}
+
+.custom-day-btn:hover {
+  background: rgba(255, 193, 7, 0.1) !important;
+  transform: translateY(-5px);
+  border-color: #ffc107 !important;
+}
+
+.custom-day-btn.active {
+  background: #ffc107 !important;
+  color: #000 !important;
+  box-shadow: 0 10px 20px rgba(255, 193, 7, 0.3);
+  transform: scale(1.05);
+}
+
+/* Image Wrapper for smooth hover */
+.event-img-wrapper {
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.event-img-wrapper img {
+  transition: transform 0.8s ease;
+}
+
+.event-img-wrapper:hover img {
+  transform: scale(1.1);
+}
+
+/* Tab Content Smoothness */
+.tab-pane.fade {
+  transition:
+    opacity 0.5s linear,
+    transform 0.5s ease-out;
+  transform: translateY(20px);
+}
+
+.tab-pane.show.active {
+  transform: translateY(0);
+}
+/* Subtitle Bold & Center Style */
+#events .h4 {
+  letter-spacing: 0.5px;
+  opacity: 0.9;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.bg-warning {
+  box-shadow: 0 0 10px rgba(255, 193, 7, 0.4);
+}
+/* Social Icons Styling */
+.social-icon {
+  font-size: 1.5rem;
+  opacity: 0.8;
+  color: rgba(255, 255, 255, 0.7);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icon:hover {
+  transform: translateY(-5px) scale(1.2);
+  color: #ffc107 !important;
+}
+
+/* Specific Hover Colors (Optional) */
+.social-icon.insta:hover {
+  color: #e1306c !important;
+}
+.social-icon.linkedin:hover {
+  color: #0077b5 !important;
+}
+.social-icon.youtube:hover {
+  color: #ff0000 !important;
+}
+.social-icon.whatsapp:hover {
+  color: #39cc6f !important;
+}
+.social-icon.phone:hover {
+  color: #25d366 !important;
+}
+#home .btn-warning + div {
+  margin-top: 10px !important;
+}
+
+.btn-warning + div.d-flex {
+  margin-top: 5px !important;
+}
+
+#home .lead {
+  font-weight: 500 !important;
+  color: #ffffff !important;
+  opacity: 1 !important;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.text-warning.small {
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+/* body {
+    background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), 
+                url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-attachment: fixed; 
+    background-position: center;
+    color: white;
+} */
+.navbar-toggler {
+  border-color: none !important;
+  outline: none !important;
+  transition: all 0.3s ease;
+  border-radius: 50% !important;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='%23ffc107' stroke-width='3' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E") !important;
+}
+
+.navbar-toggler:active,
+.navbar-toggler:focus {
+  box-shadow: 0 0 20px rgba(255, 193, 7, 0.5) !important;
+  outline: none !important;
+  background-color: rgba(241, 189, 32, 0.15) !important;
+}
+.navbar-toggler:hover {
+  background-color: rgba(255, 193, 7, 0.15) !important;
+  box-shadow: 0 0 15px rgba(255, 193, 7, 0.3);
+}
+/* Reserve a Table button hover effect */
+.btn-warning {
+  transition: all 0.3s ease !important;
+}
+
+.btn-warning:hover {
+  transform: translateY(-8px) !important;
+  box-shadow: 0 10px 20px rgba(255, 193, 7, 0.4) !important;
+  background-color: #ffca2c !important;
+}
+#progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 4px;
+  background: #ffc107;
+  z-index: 99999;
+  transition: width 0.2s ease;
+}
+.floating-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #ffc107;
+  color: black;
+  padding: 15px 22px;
+  border-radius: 50px;
+  font-weight: bold;
+  text-decoration: none;
+  z-index: 9999;
+  box-shadow: 0 10px 25px rgba(255, 193, 7, 0.4);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.menu-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.filter-btn {
+  border: none;
+  background: #111;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 50px;
+  transition: 0.3s ease;
+  font-weight: 500;
+}
+
+.filter-btn:hover {
+  background: #ffc107;
+  color: black;
+  transform: translateY(-3px);
+}
+
+.filter-btn.active {
+  background: #ffc107;
+  color: black;
+  box-shadow: 0 5px 15px rgba(255, 193, 7, 0.4);
+}
+.menu-search-input {
+  width: 300px;
+  max-width: 90%;
+  padding: 14px 20px;
+  border-radius: 50px;
+  border: none;
+  outline: none;
+  background: #f5f5f5;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+.testimonial-card {
+  max-width: 700px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px;
+  border-radius: 25px;
+  backdrop-filter: blur(10px);
+}
+
+.testimonial-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #ffc107;
+}
+.footer-section {
+  background: #0a0a0a;
+  color: white;
+  padding: 60px 0;
+}
+#loader {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999999;
+  color: #ffc107;
+}
+@keyframes floatDish {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+.menu-scroll-wrapper {
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 20px;
+}
+
+.menu-scroll-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+
+.menu-scroll-wrapper::-webkit-scrollbar-thumb {
+  background: #ffc107;
+  border-radius: 20px;
+}
+
+.menu-container {
+  display: flex;
+  gap: 25px;
+  width: max-content;
+  padding: 20px 10px;
+}
+
+.menu-card-custom {
+  min-width: 300px;
+
+  background: #111;
+
+  border-radius: 25px;
+
+  overflow: hidden;
+
+  color: white;
+
+  transition: 0.4s ease;
+
+  flex-shrink: 0;
+}
+
+.menu-card-custom:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(255, 193, 7, 0.2);
+}
+
+.menu-card-custom img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.menu-card-custom h4 {
+  padding: 20px 20px 10px;
+}
+
+.menu-card-custom p {
+  padding: 0 20px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.menu-card-custom span {
+  display: block;
+  padding: 20px;
+  color: #ffc107;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
